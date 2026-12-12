@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cinderbound — a roguelike deckbuilder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <div id="backdrop" aria-hidden="true">
+    <div class="moon"></div>
+    <div class="tower-silhouette"></div>
+    <div class="ember-field" id="emberField"></div>
+  </div>
+  <header id="topbar"></header>
+  <main id="app"></main>
+  <div id="floaters" aria-hidden="true"></div>
+  <div id="toast" role="status"></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
